@@ -3,7 +3,7 @@
 - **Course:** Technology and Information System (SECP1513), Section 01, Semester 1 (2026/2027)
 - **Group:** SECP Group 2
 - **Video Link:** https://drive.google.com/file/d/1lFv1UuUVmHBCDecFZUDT-r8I7_K27hYz/view?usp=sharing
-- **Summary PDF:** [NALI_2026_AI_Video_-_SECP_Group_2.pdf](./NALI_2026_AI_Video_-_SECP_Group_2.pdf)
+- **Summary PDF:**file:///C:/Users/User/Downloads/Telegram%20Desktop/NALI_2026_AI_Video_-_SECP_Group_2.pdf
 
 ## Group Members
 | No. | Name | Matric No. |
