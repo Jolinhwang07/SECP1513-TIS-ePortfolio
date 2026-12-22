@@ -2,7 +2,7 @@
 
 - **Course:** Technology and Information System (SECP1513)
 - Date：4th November 2026
-  Location: N28 Level4 BK10
+- Location: N28 Level4 BK10
 
 ## Components Identified / Assembled
 - **Screwdriver:** Essential hand tool used to secure and fasten internal components and the PC casing.
