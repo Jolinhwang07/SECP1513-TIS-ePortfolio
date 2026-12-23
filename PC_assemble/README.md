@@ -22,7 +22,7 @@
 7. **Close the Case:** Once testing is successful, replace and fasten the upper cover of the PC casing using a screwdriver.
 
 ## Photos
-- （放装机照片，例如 `![PC Assemble](./images/pc-lab.jpg)`；若引用他人示意图请标明来源链接）[cite: 1]
+Link=>
 
 ## Reflection
 This PC Assemble activity turned abstract hardware concepts from the textbook into real hands-on experience. Instead of just memorizing component names and definitions, I gained a genuine understanding of how each part works together to keep a computer running smoothly. Through installing the parts and connecting the cables myself, I also developed sharper attention to detail and a more methodical habit for troubleshooting—skills that will be very useful for diagnosing hardware issues, upgrading components, and communicating technical details clearly in a team. Overall, building a PC from scratch and successfully powering it on sparked a stronger interest and confidence in computer architecture.
