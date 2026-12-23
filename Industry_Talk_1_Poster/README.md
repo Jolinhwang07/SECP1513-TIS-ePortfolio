@@ -5,7 +5,7 @@
 - **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT)
 - **Date & Platform:** 26 October 2026 | Cisco Webex
 - **Group:** SECP Group 2
-- **Poster File:** [SECP_Group2_Poster.pdf](./SECP_Group2_Poster.pdf)
+- **Poster File:** Industry_Talk_1_Poster/SECP_Group2_Poster (1).pdf
 
 ## Executive Summary
 Dr. Hafis shared his transition from engineer and lecturer to CEO of AR Mechatronics PLT (a UTM spin-off). Using the **MyREDS** visitor-management case study, the talk emphasized that sustainable ICT solutions must solve real problems, fit everyday workflows, and remain financially viable by combining technical execution with business thinking.
