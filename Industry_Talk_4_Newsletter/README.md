@@ -5,7 +5,7 @@
 - **Speaker:** Ts. Nor Faiz bin Muhammad Nor (CEO, Bintara Solutions Sdn. Bhd.)
 - **Date & Platform:** 9 December 2026 | Cisco Webex
 - **Group:** Group 2
-- **Newsletter PDF:** [View 2-Page Newsletter](./SECP1513_Sec01_Group2_Assignment4_Newsletter.pdf)
+- **Newsletter PDF:** [View 2-Page Newsletter](./SECP1513_Sec01_Group2_Assignment4_Newsletter%20(2)_2.pdf)
 
 ## Summary of the Talk
 Ts. Nor Faiz bin Muhammad Nor—a UTM Computer Science alumnus and CEO of Bintara Solutions—shared global job outlook trends (2025–2030), how AI is reshaping entry-level computing roles, and practical advice on treating GitHub as a portfolio, balancing technical and people skills, and leveraging Malaysian start-up support agencies (such as Cradle, MRANTI, MTDC, and MDEC).
