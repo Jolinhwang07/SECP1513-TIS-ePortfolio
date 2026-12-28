@@ -1,5 +1,4 @@
 # Assignment 1: AI Video on Visit to NALI 2026
-# Assignment 1: AI Video on Visit to NALI 2026
 
 <p align="center">
   <img src="./nali-2026-banner.png" 
