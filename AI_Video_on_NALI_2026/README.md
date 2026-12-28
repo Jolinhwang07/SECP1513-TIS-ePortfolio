@@ -1,4 +1,13 @@
 # Assignment 1: AI Video on Visit to NALI 2026
+# Assignment 1: AI Video on Visit to NALI 2026
+
+<p align="center">
+  <img src="./nali-2026-banner.png" 
+       alt="NALI 2026 Banner" 
+       width="100%">
+</p>
+
+---
 
 - **Course:** Technology and Information System (SECP1513), Section 01, Semester 1 (2026/2027)
 - **Group:** SECP Group 2
